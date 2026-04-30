@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web 1993 - A noite em que a Web ficou aberta para o mundo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="pagina">
+    <nav class="navegacao" aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#noite">A Noite</a>
+      <a href="#elementos">Elementos da Web</a>
+      <a href="#contato">Contato</a>
+      <a href="#downloads">Arquivos</a>
+    </nav>
+
+    <hr>
+
+    <section id="inicio" class="abertura">
+      <h1>Web 1993</h1>
+      <p>A noite em que a Web ficou<br>aberta para o mundo</p>
+    </section>
+
+    <section class="grade-informacoes" id="noite">
+      <article class="caixa">
+        <h2>30/04/1993</h2>
+        <p>
+          Nesta data, o CERN colocou a World Wide Web no domínio público.
+          A partir dessa noite, a Web deixou de ser restrita aos laboratórios
+          e se abriu para o mundo.
+        </p>
+        <a href="#contato">Saiba mais -&gt;</a>
+      </article>
+
+      <article class="caixa" id="elementos">
+        <h2>Elementos da Web</h2>
+        <ul>
+          <li><a href="#">HTML (páginas)</a></li>
+          <li><a href="#">URL (endereços)</a></li>
+          <li><a href="#">HTTP (protocolo)</a></li>
+          <li><a href="#">Navegadores</a></li>
+          <li><a href="#">Servidores</a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="contato caixa" id="contato">
+      <h2>Fale conosco</h2>
+
+      <form id="form-web" novalidate>
+        <div class="area-formulario">
+          <div class="campos">
+            <div class="linha-formulario">
+              <label for="nome">Nome:</label>
+              <input type="text" id="nome" name="nome" autocomplete="name">
+            </div>
+
+            <div class="linha-formulario">
+              <label for="email">E-mail:</label>
+              <input type="email" id="email" name="email" autocomplete="email">
+            </div>
+
+            <div class="linha-formulario linha-mensagem">
+              <label for="mensagem">Mensagem:</label>
+              <textarea id="mensagem" name="mensagem" rows="4"></textarea>
+            </div>
+          </div>
+
+          <div class="acoes">
+            <button type="submit">Enviar</button>
+            <p id="retorno">Preencha todos os campos<br>com um e-mail válido.</p>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section class="downloads caixa" id="downloads">
+      <h2>Arquivos do projeto</h2>
+      <p>Baixe os arquivos complementares desta página:</p>
+
+      <ul>
+        <li>
+          <a href="style.css" download="style.css">Baixar CSS</a>
+        </li>
+        <li>
+          <a href="script.js" download="script.js">Baixar JavaScript</a>
+        </li>
+      </ul>
+    </section>
+
+    <hr>
+
+    <footer class="rodape">
+      <span>© 1993 Web para todos. Todos os direitos reservados.</span>
+      <span>Última atualização: 30/04/1993</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
